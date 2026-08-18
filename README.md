@@ -1,7 +1,7 @@
 
-# 🔍 Gobuster Lab – Hands-On Web Directory Enumeration
+# Gobuster Lab – Hands-On Web Directory Enumeration
 
-## 📌 What This Repo Includes
+## What This Repo Includes
 
 This repository contains a small vulnerable lab environment designed to help you practice directory brute-forcing with Gobuster.  
 It simulates a real-world scenario where a website has both visible and hidden directories.
@@ -15,7 +15,7 @@ By following this guide, you will:
 
 ---
 
-## 📃Table of Contents
+## Table of Contents
 - [Prerequisites](#%EF%B8%8F-prerequisites)
 - [How to Use This Lab](#-getting-started)
 - [Running Gobuster](#-running-gobuster)
@@ -26,7 +26,7 @@ By following this guide, you will:
 
 ---
 
-## 🛠️ Prerequisites
+## Prerequisites
 
 Make sure you have the following installed on your machine:
 
@@ -37,15 +37,15 @@ Make sure you have the following installed on your machine:
 
 ---
 
-## 📂 Getting Started
+## Getting Started
 
-### 1️⃣ Clone the Repository
+### Clone the Repository
 ```bash
 git clone https://github.com/Dev-Ahmed-Hassan/gobuster-lab.git
 cd gobuster-lab
 ```
 
-### 2️⃣ Run the Local Server
+### Run the Local Server
 
 You can start the local server in two ways:
 
@@ -60,11 +60,11 @@ python app.py
 ```
 
 Your server will now be running locally on:  
-👉 http://127.0.0.1:8000
+  -> http://127.0.0.1:8000
 
 ---
 
-## 🚀 Running Gobuster
+##  Running Gobuster
 
 Open a new terminal in the same project folder and run:
 
@@ -80,7 +80,7 @@ gobuster dir -u http://127.0.0.1:8000 -w wordlist.txt -q
 
 ---
 
-## 📊 Expected Results
+## Expected Results
 
 If everything works, Gobuster should discover hidden files/directories such as:
 
@@ -95,7 +95,7 @@ If everything works, Gobuster should discover hidden files/directories such as:
 
 ---
 
-## 🔐 Security Takeaways
+## Security Takeaways
 
 - Developers often leave behind backup files, test directories, or admin panels exposed.  
 - Attackers use tools like Gobuster to discover these hidden paths.  
@@ -107,7 +107,7 @@ If everything works, Gobuster should discover hidden files/directories such as:
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 ![Gobuster Results](./image/SS.png)  
 This screenshot shows **Gobuster successfully discovering hidden directories** such as `/hidden`, `/admin`, `/logs`, `/backup`, and the `robots.txt` file.  
@@ -118,7 +118,7 @@ This screenshot shows the server logs for the requests made by gobuster
 
 ---
 
-## 📌 Next Steps (Optional)
+## Next Steps (Optional)
 
 - Try subdomain enumeration with Gobuster.  
 - Use Wireshark to capture and analyze requests made by Gobuster.  
